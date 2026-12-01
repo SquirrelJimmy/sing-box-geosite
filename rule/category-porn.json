@@ -6526,7 +6526,13 @@
         "zzdh808.com",
         "zzdh99.com",
         "zzgays.com",
-        "zzycdz.com"
+        "zzycdz.com",
+        "javdb.xxx"
+      ]
+    },
+    {
+      "domain_regex": [
+        "^(.+\\.)?javdb[0-9]+\\.xxx$"
       ]
     }
   ],
